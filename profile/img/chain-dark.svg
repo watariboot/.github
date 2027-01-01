@@ -1,0 +1,25 @@
+<!-- SPDX-License-Identifier: MIT -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 230" width="1000" height="230" role="img">
+<title>Boot chain: iBoot, m1n1, Watari EL2, EDK2 UEFI, Windows 11 ARM64</title>
+<style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<rect x="1" y="1" width="998" height="228" rx="14" fill="#000000" stroke="#333333" stroke-width="2"/>
+<path d="M14 34H182L205 84L182 134H14Z" fill="#00AAAA" stroke="#00AAAA" stroke-width="2"/>
+<text x="103" y="78" font-size="21" fill="#000" text-anchor="middle" font-weight="700" >iBoot</text>
+<text x="103" y="104" font-size="13" fill="#000" text-anchor="middle" >Apple firmware</text>
+<path d="M208 34H376L399 84L376 134H208L230 84Z" fill="#00AAAA" stroke="#00AAAA" stroke-width="2"/>
+<text x="307" y="78" font-size="21" fill="#000" text-anchor="middle" font-weight="700" >m1n1</text>
+<text x="307" y="104" font-size="13" fill="#000" text-anchor="middle" >Asahi bootloader</text>
+<path d="M402 34H570L593 84L570 134H402L424 84Z" fill="#000000" stroke="#FFFFFF" stroke-width="5"/>
+<text x="501" y="78" font-size="21" fill="#FFFFFF" text-anchor="middle" font-weight="700" >Watari EL2</text>
+<text x="501" y="104" font-size="13" fill="#FFFFFF" text-anchor="middle" >vGIC·PSCI·timer·IPI</text>
+<path d="M596 34H764L787 84L764 134H596L618 84Z" fill="#0000AA" stroke="#0000AA" stroke-width="2"/>
+<text x="695" y="78" font-size="21" fill="#fff" text-anchor="middle" font-weight="700" >EDK2 UEFI</text>
+<text x="695" y="104" font-size="13" fill="#fff" text-anchor="middle" >+ ACPI tables</text>
+<path d="M790 34H958L981 84L958 134H790L812 84Z" fill="#0000AA" stroke="#0000AA" stroke-width="2"/>
+<text x="889" y="78" font-size="21" fill="#fff" text-anchor="middle" font-weight="700" >Windows 11</text>
+<text x="889" y="104" font-size="13" fill="#fff" text-anchor="middle" >ARM64, at EL1</text>
+<path d="M303 178V142" stroke="#FFFFFF" stroke-width="3" stroke-dasharray="6 5"/><path d="M296.0 148.1L310.0 148.1L303.0 135.9Z" fill="#FFFFFF"/>
+<text x="263" y="204" font-size="17" fill="#AAAAAA" text-anchor="start" >today: fed over USB by a second machine, from RAM (tethered)</text>
+
+</svg>

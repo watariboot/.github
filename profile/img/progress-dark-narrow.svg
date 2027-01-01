@@ -1,0 +1,33 @@
+<!-- SPDX-License-Identifier: MIT -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 588" width="420" height="588" role="img">
+<title>Progress: three crossings done, four still ahead</title>
+<style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
+.h{animation:n 1.6s ease-in-out infinite}@keyframes n{50%{transform:translateX(6px)}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<rect x="1" y="1" width="418" height="586" rx="14" fill="#000000" stroke="#333333" stroke-width="2"/>
+<text x="20" y="38" font-size="21" fill="#FFFFFF" text-anchor="start" font-weight="700" >HOW FAR ACROSS ARE WE?</text>
+<path d="M34 90V277.0" stroke="#55FFFF" stroke-width="7"/><path d="M34 277.0V534" stroke="#AAAAAA" stroke-width="3" stroke-dasharray="3 8"/>
+<path d="M20.0 102.1L48.0 102.1L34.0 77.9Z" fill="#55FFFF" stroke="#55FFFF" stroke-width="3"/>
+<text x="62" y="88" font-size="17" fill="#FFFFFF" text-anchor="start" font-weight="700" >Lock screen, in QEMU</text>
+<text x="62" y="111" font-size="14" fill="#AAAAAA" text-anchor="start" >2026-10-20, virtual machine</text>
+<path d="M20.0 168.1L48.0 168.1L34.0 143.9Z" fill="#55FFFF" stroke="#55FFFF" stroke-width="3"/>
+<text x="62" y="154" font-size="17" fill="#FFFFFF" text-anchor="start" font-weight="700" >Windows Setup on a real M1</text>
+<text x="62" y="177" font-size="14" fill="#AAAAAA" text-anchor="start" >from a USB stick, eight cores</text>
+<path d="M20.0 234.1L48.0 234.1L34.0 209.9Z" fill="#55FFFF" stroke="#55FFFF" stroke-width="3"/>
+<text x="62" y="220" font-size="17" fill="#FFFFFF" text-anchor="start" font-weight="700" >Keyboard and trackpad in Setup</text>
+<text x="62" y="243" font-size="14" fill="#AAAAAA" text-anchor="start" >internal ones, 2027-01-01</text>
+<path d="M20.0 348.1L48.0 348.1L34.0 323.9Z" fill="#000000" stroke="#AAAAAA" stroke-width="3"/>
+<text x="62" y="334" font-size="17" fill="#AAAAAA" text-anchor="start" >Boot without a second machine</text>
+<text x="62" y="357" font-size="14" fill="#AAAAAA" text-anchor="start" >still tethered</text>
+<path d="M20.0 414.1L48.0 414.1L34.0 389.9Z" fill="#000000" stroke="#AAAAAA" stroke-width="3"/>
+<text x="62" y="400" font-size="17" fill="#AAAAAA" text-anchor="start" >Install Windows on the Mac</text>
+<text x="62" y="423" font-size="14" fill="#AAAAAA" text-anchor="start" >not possible yet</text>
+<path d="M20.0 480.1L48.0 480.1L34.0 455.9Z" fill="#000000" stroke="#AAAAAA" stroke-width="3"/>
+<text x="62" y="466" font-size="17" fill="#AAAAAA" text-anchor="start" >Internal SSD</text>
+<text x="62" y="489" font-size="14" fill="#AAAAAA" text-anchor="start" >no driver</text>
+<path d="M20.0 546.1L48.0 546.1L34.0 521.9Z" fill="#000000" stroke="#AAAAAA" stroke-width="3"/>
+<text x="62" y="532" font-size="17" fill="#AAAAAA" text-anchor="start" >Wi-Fi, audio, graphics</text>
+<text x="62" y="555" font-size="14" fill="#AAAAAA" text-anchor="start" >no driver (no GPU acceleration)</text>
+<path class="h" d="M12 266.0L31 277.0L12 288.0Z" fill="#FFFFFF"/><path d="M46 277.0H390" stroke="#FFFFFF" stroke-width="2"/><rect x="62" y="263.0" width="150" height="28" fill="#FFFFFF"/><text x="137" y="283" font-size="17" fill="#000000" text-anchor="middle" font-weight="700" >WE ARE HERE</text>
+
+</svg>
