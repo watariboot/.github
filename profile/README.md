@@ -34,8 +34,8 @@ An open research project to boot Windows natively on Macs, starting with the M1,
 
 ## The failures are public
 
-**63 numbered entries** of dead ends, wrong guesses and traps, each written down. Start there if you like real debugging: **[FAILURES.md](https://github.com/ZonatedCord/WatariBoot/blob/main/docs/FAILURES.md)**
+**63 numbered entries** of dead ends, wrong guesses and traps, each written down. Start there if you like real debugging: **[FAILURES.md](https://github.com/watariboot/WatariBoot/blob/main/docs/FAILURES.md)**
 
-[Project](https://github.com/ZonatedCord/WatariBoot#readme) · [Status](https://github.com/ZonatedCord/WatariBoot/blob/main/docs/STATUS.md) · [FAQ](https://github.com/ZonatedCord/WatariBoot/blob/main/docs/FAQ.md) · [Contributing](https://github.com/ZonatedCord/WatariBoot/blob/main/docs/CONTRIBUTING.md)
+[Project](https://github.com/watariboot/WatariBoot#readme) · [Status](https://github.com/watariboot/WatariBoot/blob/main/docs/STATUS.md) · [FAQ](https://github.com/watariboot/WatariBoot/blob/main/docs/FAQ.md) · [Contributing](https://github.com/watariboot/WatariBoot/blob/main/docs/CONTRIBUTING.md)
 
 <sub>Independent project. Not affiliated with, endorsed by or sponsored by Apple or Microsoft.</sub>
